@@ -7,6 +7,6 @@ To install GeyserVoice on your Minecraft Java server, follow the steps:
 
 Configuration
 For configure the plugin^
-- open plugins/GeyserVoice/config.yml
-- configure the `host`, `port` and `server-key` and run `voice reload`.
-- congratulations, your server uses VoiceCraft.
+- Open `plugins/GeyserVoice/config.yml`.
+- Configure the `host`, `port` and `server-key` and run `voice reload`.
+- Congratulations, your server uses VoiceCraft.
