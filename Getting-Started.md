@@ -1,6 +1,6 @@
 Installation
 To install GeyserVoice on your Minecraft Java server, follow the steps:
-- Go to the [releases](https://github.com/mineserv-top/GeyserVoice/releases/tag/1.0.0) page.
+- Go to the [releases](https://github.com/mineserv-top/GeyserVoice/releases/) page.
 - Download latest release jar.
 - Put the jar file to your plugins folder.
 - Restart your server.
