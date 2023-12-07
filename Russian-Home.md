@@ -7,7 +7,7 @@
 # Установка сервера голосового чата
 Чтобы установить сервер голосового чата, выполните следующие действия:
 - Перейдите на страницу [релизы](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/releases/).
-- Загрузите VoiceCraft.Server.zip.
+- Загрузите `VoiceCraft.Server.zip`.
 - Распакуйте архив.
 - Теперь вы можете установить сервер голосового чата на ваш хостинг. Поддерживается как Linux, так и Windows. Для запуска требуется dotnet 7.
 - Команды запуска: Linux - `dotnet VoiceCraft.Server.dll`, Windows - `VoiceCraft.Server.exe`.
